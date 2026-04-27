@@ -46,6 +46,8 @@ init();
    player = (player=='X') ? "O" : "X";
    currentPlayer = (currentPlayer==x) ? y : x;
    statusTxt.textContent = `${player} Your Turn`;
+   statusTxt.classList.add("flash");
+   setTimeout(() => statusTxt.classList.remove("flash"), 300);
  }
 
  function checkWinner(){
